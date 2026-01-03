@@ -239,6 +239,5 @@ public class BookingService {
             }
 
             return bookingDto;
-
     }
 }
